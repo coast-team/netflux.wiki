@@ -9,5 +9,6 @@ Run Atom from the command line (this way *linter-js-standard* package will work 
   * Check `Language Config-JavaScript-Disable Beautifying Language` and `Language Config-JSON-Beautify On Save` options.
 
 ### Optional
+* [highlight-selected](https://atom.io/packages/highlight-selected)
 * [file-icons](https://atom.io/packages/linter-htmlhint)
 * [minimap](https://atom.io/packages/minimap)
