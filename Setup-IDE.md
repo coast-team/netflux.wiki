@@ -4,7 +4,7 @@ Install the latest version from [here](https://atom.io/).
 ## Packages
 Run Atom from the command line (this way *linter-js-standard* package will work properly) in the project folder by executing `atom` command. In `Edit`->`Preferences`->`Install` find and install the following packages:
 
-* [linter-js-standard](https://atom.io/packages/linter-htmlhint)
+* [linter-js-standard](https://atom.io/packages/linter-js-standard)
 * [atom-beautify](https://atom.io/packages/atom-beautify)
   * Check `Language Config-JavaScript-Disable Beautifying Language` and `Language Config-JSON-Beautify On Save` options.
 
