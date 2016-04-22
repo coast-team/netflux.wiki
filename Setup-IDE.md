@@ -12,4 +12,4 @@ Run Atom from the command line (this way *linter-js-standard* package will work 
 
 ### Optional
 * [highlight-selected](https://atom.io/packages/highlight-selected)
-* [file-icons](https://atom.io/packages/linter-htmlhint)
+* [file-icons](https://atom.io/packages/file-icons)
