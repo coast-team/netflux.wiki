@@ -1,0 +1,1 @@
+- Peer id in spec2 is of type `string`
